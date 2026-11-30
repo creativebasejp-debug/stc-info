@@ -137,6 +137,16 @@
           "type": "rewrite",
           "source": "/ip/support",
           "destination": "/ip/support.html"
+        },
+        {
+          "type": "rewrite",
+          "source": "/fe/privacy",
+          "destination": "/fe/privacy.html"
+        },
+        {
+          "type": "rewrite",
+          "source": "/fe/support",
+          "destination": "/fe/support.html"
         }
       ],
       "headers": [
