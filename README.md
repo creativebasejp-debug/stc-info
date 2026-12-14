@@ -12,6 +12,7 @@ One Render static site (service `stc-info`) serves every NEF product's Privacy/S
   - `sg/` = PASS for 情報セキュリティマネジメント
   - `ip/` = PASS ITパスポート
   - `fe/` = 基本情報技術者試験 過去問と解説
+  - `boki/` = PASS 簿記初級
 
 ## Adding a product (no DNS / Render changes)
 1. Add `<product>/privacy.html` and `<product>/support.html` (copy `dojo/`, edit title/body/nav links).
