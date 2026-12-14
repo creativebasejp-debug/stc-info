@@ -131,6 +131,59 @@ body[class^="t-"] .end{background:var(--app)}.end h2{font-size:clamp(1.8rem,7.4v
  .rail{overflow:visible;justify-content:center}.rail img{width:260px}.rail img:first-child,.rail img:last-child{margin:0}
  .others.two{grid-template-columns:repeat(2,1fr)}.others.two:has(li:nth-child(3)){grid-template-columns:repeat(3,1fr)}
 }
+
+/* 経路別の訴求(2026-12-14) */
+.hero .wall{height:40%}
+.hero h1{font-size:clamp(2.5rem,11vw,5rem)}
+.hero .chips{margin-top:16px}
+.go{max-width:460px;margin:18px auto 0;text-align:left}
+.go a{display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:18px;padding:10px 12px;margin-top:8px;text-decoration:none}
+.go img{width:46px;height:46px;border-radius:11px;flex:none}
+.go span{flex:1;min-width:0;line-height:1.35}.go b{display:block;font-size:.95rem}.go small{display:block;font-size:.8rem;font-weight:700;opacity:.75}
+.go em{font-style:normal;font-weight:800;background:var(--mark);border-radius:999px;padding:6px 16px;font-size:.88rem}
+.alt{display:inline-block;margin-top:16px;color:#fff;font-weight:700;font-size:.9rem}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px 0 22px;text-align:left}
+.proof li{background:rgba(255,255,255,.14);border-radius:16px;padding:10px 14px;line-height:1.35}
+.proof b{display:block;font-size:1.25rem}.proof span{display:block;font-size:.76rem;opacity:.9}
+.lp-hero h1{font-size:clamp(1.9rem,8.4vw,3.4rem);line-height:1.25}
+.under{margin-top:12px;font-size:.86rem;opacity:.9}
+.vp{font-size:clamp(1.35rem,6vw,2rem);font-weight:900;line-height:1.4;margin:14px 0 4px}
+.vchips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 20px}
+.vchips li{background:#fff;color:var(--app);border-radius:999px;padding:5px 14px;font-weight:800;font-size:.86rem}
+.ap-hero .under{max-width:30em;margin:14px auto 0}
+.try{max-width:640px;margin:0 auto;padding:56px var(--side) 40px}
+.try h2{font-size:clamp(1.6rem,7vw,2.4rem)}.try .q{margin:18px 0;font-weight:700}
+.try details{border:2px solid var(--mist);border-radius:16px;margin-top:10px;background:#fff;color:var(--ink)}
+.try summary{display:flex;gap:12px;padding:14px 16px;cursor:pointer;font-weight:700;list-style:none}.try summary::-webkit-details-marker{display:none}
+.try summary b{color:var(--app)}
+.try details p{padding:0 16px 16px;margin:0;font-size:.94rem}.try details p strong{display:block;margin-bottom:4px}
+.try details.ok[open]{border-color:#0a7a3e;background:#effaf3}.try details.ng[open]{border-color:#c0392b;background:#fdf1ef}
+.try .src{margin-top:14px;font-size:.78rem;color:var(--sub)}.try .more-q{margin:24px 0 12px;font-weight:800;text-align:center}
+.try .dl{display:block;text-align:center;background:var(--app);color:#fff}
+.pick{margin:22px 0}.pick li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:2px solid var(--mist)}
+.pick img{width:48px;height:48px;border-radius:12px;flex:none}.pick span{flex:1;min-width:0}.pick b,.pick small{display:block}.pick small{color:var(--sub);font-size:.8rem}
+.pick a{font-weight:800;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;white-space:nowrap;font-size:.86rem}
+@media(min-width:900px){
+ .hero .wall{height:100%}.go{margin-left:0}
+}
+.qr{display:none}
+.share{margin-top:14px;font-size:.88rem;font-weight:700}.share a{text-decoration:underline}
+.group{max-width:720px;margin:32px auto 12px;padding:0 var(--side);font-size:1.05rem}
+@media(min-width:900px){
+ .qr{display:flex;align-items:center;gap:16px;margin-top:20px;background:#fff;color:var(--ink);border-radius:20px;padding:12px 20px 12px 12px;width:fit-content;text-align:left;font-size:.85rem}
+ .qr img{width:112px;height:112px}.qr b{display:block;font-size:1rem}
+ .ap-hero .qr{margin-inline:auto}
+}
+.try summary::after{margin-left:auto;align-self:center}
+.hero .all{margin:14px auto 0;max-width:none;font-size:1.05rem;font-weight:800;color:var(--mark)}
+.hero .lead-free{margin:18px auto 0;font-size:.86rem;font-weight:800;color:#fff}
+.go{margin-top:2px}
+.proof{grid-template-columns:repeat(3,1fr)}
+.proof li:first-child{grid-column:1/-1;background:#fff;color:var(--app);text-align:center}.proof li:first-child b{font-size:1.9rem}.proof li:first-child span{font-size:.82rem}
+.proof li{padding:10px}.proof b{font-size:1.05rem}.proof span{font-size:.7rem}
+.vchips li:first-child{background:#ffd94a;color:#0c1230;font-size:1.05rem;padding:6px 20px}
+@media(min-width:900px){.hero .all,.hero .lead-free{margin-left:0}}
+@media(min-width:900px){.hero h1{font-size:min(4.6vw,3.8rem)}}
 body.t-ip{--app:#d93a12}
 body.t-sg{--app:#0b4fc4}
 body.t-fe{--app:#0a7a3e}
