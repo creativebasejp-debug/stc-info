@@ -1,0 +1,49 @@
+.map{counter-reset:all 0 last 0 topics 0;margin:1.5rem 0}
+.map ol.topics{list-style:none;margin:0;padding:0}
+.map .head,.map li label{display:grid;grid-template-columns:1fr auto 3.2em;align-items:center;gap:.5rem}
+.map .head{font-size:.72rem;color:#5b6675;padding:0 0 .3rem 2.1rem}
+.map .head .yrs i{font-style:normal;width:1.5rem;text-align:center}
+.map li{position:relative;border-top:1px solid #e3e7ec;padding:.55rem 0 .35rem 2.1rem;margin:0}
+.map li input{position:absolute;left:0;top:.7rem;width:1.35rem;height:1.35rem;margin:0;accent-color:#1d4f7c}
+.map li label{cursor:pointer;min-height:1.7rem}
+.map .nm{font-weight:600;font-size:.95rem;line-height:1.35}
+.map .yrs{display:flex;gap:.2rem}
+.map .yrs b{width:1.5rem;height:1.5rem;border-radius:.35rem;display:grid;place-items:center;font-size:.75rem;font-weight:600}
+.map .yrs .h0{background:#eef1f4}
+.map .yrs .h1{background:#b9d3ea;color:#10304f}
+.map .yrs .h2{background:#1d4f7c;color:#fff}
+.map .n{text-align:right;font-size:.85rem;font-variant-numeric:tabular-nums}
+.map input:checked+label .nm{color:#1d4f7c}
+.map details{font-size:.85rem;margin:.1rem 0 0}
+.map details summary{color:#5b6675;cursor:pointer}
+.map details p{margin:.35rem 0}
+.map .refs{color:#5b6675;font-size:.78rem}
+.map .score{position:sticky;bottom:0;background:#10304f;color:#fff;border-radius:.9rem;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px));margin-top:.6rem;box-shadow:0 -2px 12px rgba(16,48,79,.18);line-height:1.5}
+.map .score p{margin:0;font-size:.85rem}
+.map .score .big::after{content:counter(last);font-size:1.7rem;font-weight:700;font-variant-numeric:tabular-nums;margin:0 .15em;color:#ffd75e}
+.map .score .all::after{content:counter(all)}
+.map .score .tp::after{content:counter(topics)}
+main .seat li{margin:.25rem 0}
+.map input.t0:checked{counter-increment:all 10 last 2 topics 1}
+.map input.t1:checked{counter-increment:all 10 last 2 topics 1}
+.map input.t2:checked{counter-increment:all 9 last 2 topics 1}
+.map input.t3:checked{counter-increment:all 8 last 2 topics 1}
+.map input.t4:checked{counter-increment:all 8 last 1 topics 1}
+.map input.t5:checked{counter-increment:all 7 last 1 topics 1}
+.map input.t6:checked{counter-increment:all 7 last 2 topics 1}
+.map input.t7:checked{counter-increment:all 6 last 1 topics 1}
+.map input.t8:checked{counter-increment:all 6 last 2 topics 1}
+.map input.t9:checked{counter-increment:all 6 last 1 topics 1}
+.map input.t10:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t11:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t12:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t13:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t14:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t15:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t16:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t17:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t18:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t19:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t20:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t21:checked{counter-increment:all 5 last 1 topics 1}
+.map input.t22:checked{counter-increment:all 3 last 0 topics 1}
