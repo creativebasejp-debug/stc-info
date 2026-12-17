@@ -1,0 +1,17 @@
+.plan{background:#fff;border:2px solid #14305a;border-radius:18px;padding:14px;margin:20px 0}
+.plan fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.plan legend{font-weight:700;padding:0 0 10px}
+.plan input{position:absolute;opacity:0;width:1px;height:1px}
+.plan label{display:flex;flex-direction:column;justify-content:center;border:1.5px solid #c9d4d2;border-radius:12px;padding:8px 10px;min-height:52px;line-height:1.3;cursor:pointer}
+.plan label b{font-size:1.1rem}.plan label small{font-size:.75rem;color:#4b5a58}
+.plan input:checked+label{background:#14305a;border-color:#14305a;color:#fff}.plan input:checked+label small{color:#cfe0f5}
+.plan input:focus-visible+label{outline:3px solid #e0a800;outline-offset:1px}
+.plan .o{display:none;margin-top:14px;background:#eef3fa;border-radius:12px;padding:10px 14px}
+.plan .o p{margin:.3rem 0}.plan .v{font-size:1.05rem;font-weight:700}.plan .v b{font-size:1.9rem;color:#14305a}.plan .v span{font-weight:400}.plan .v.no{font-size:1.5rem;color:#9b1c1c}
+.plan:has(#s0:checked) .o0{display:block}
+.plan:has(#s5:checked) .o5{display:block}
+.plan:has(#s10:checked) .o10{display:block}
+.plan:has(#s12:checked) .o12{display:block}
+.plan:has(#s15:checked) .o15{display:block}
+.plan:has(#s20:checked) .o20{display:block}
+@supports not selector(:has(*)){.plan .o{display:block}}
